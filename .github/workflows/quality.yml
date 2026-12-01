@@ -34,7 +34,7 @@ jobs:
         run: |
           npm run start -- --hostname 127.0.0.1 &
           SMOKE_SCREENSHOTS=artifacts npm run smoke
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: quality-evidence
